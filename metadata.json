@@ -1,0 +1,7 @@
+{
+  "name": "AI Mentor System",
+  "description": "A personal AI-powered mentor to guide you on your journey to becoming an expert in AI, Machine Learning, and Data Science. Get structured roadmaps, resources, project ideas, and career advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
